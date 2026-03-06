@@ -7,7 +7,7 @@ abstract class AppTextStyles {
     fontFamily: 'Merriweather',
     height: 1,
     color: AppColours.neutralTxt,
-    fontSize: 96.sp,
+    fontSize: 96,
     fontWeight: FontWeight.w700,
   );
 
@@ -15,52 +15,52 @@ abstract class AppTextStyles {
     fontFamily: 'Merriweather',
     height: 1,
     color: AppColours.white,
-    fontSize: 72.sp,
+    fontSize: 72,
     fontWeight: FontWeight.w700,
   );
   static TextStyle merriInfo = TextStyle(
     fontFamily: 'Merriweather',
     color: AppColours.neutralTxt,
-    fontSize: 30.sp,
+    fontSize: 30,
     fontWeight: FontWeight.w700,
   );
   static TextStyle sectionTtl = TextStyle(
     fontFamily: 'Merriweather',
     color: AppColours.neutralTxt,
-    fontSize: 48.sp,
+    fontSize: 48,
     height: 1,
     fontWeight: FontWeight.w700,
   );
   static TextStyle merriH2 = TextStyle(
     fontFamily: 'Merriweather',
     color: AppColours.neutralTxt,
-    fontSize: 24.sp,
+    fontSize: 24,
     fontWeight: FontWeight.w700,
   );
 
   static TextStyle merriImgTtl = TextStyle(
     fontFamily: 'Merriweather',
     color: AppColours.white,
-    fontSize: 36.sp,
+    fontSize: 36,
     fontWeight: FontWeight.w700,
   );
 
   static TextStyle merriPerc = TextStyle(
     fontFamily: 'Merriweather',
     color: AppColours.white,
-    fontSize: 72.sp,
+    fontSize: 72,
     fontWeight: FontWeight.w700,
   );
   static TextStyle merriB1 = TextStyle(
     fontFamily: 'Merriweather',
     color: AppColours.neutralTxt,
-    fontSize: 20.sp,
+    fontSize: 20,
     fontWeight: FontWeight.w400,
   );
   static TextStyle merriAB = TextStyle(
     fontFamily: 'Merriweather',
     color: AppColours.primaryBg,
-    fontSize: 20.sp,
+    fontSize: 20,
     fontWeight: FontWeight.w700,
   );
 
@@ -69,7 +69,7 @@ abstract class AppTextStyles {
     color: AppColours.bodyTxt,
     wordSpacing: 6,
     letterSpacing: 4,
-    fontSize: 12.sp,
+    fontSize: 12,
 
     fontWeight: FontWeight.w700,
   );
@@ -78,7 +78,7 @@ abstract class AppTextStyles {
     fontFamily: 'Open Sans',
     color: AppColours.primaryBg,
     height: 1,
-    fontSize: 96.sp,
+    fontSize: 96,
     fontStyle: FontStyle.italic,
     fontWeight: FontWeight.w500,
   );
@@ -86,14 +86,14 @@ abstract class AppTextStyles {
   static TextStyle sansB1 = TextStyle(
     fontFamily: 'Open Sans',
     color: AppColours.neutralTxt,
-    fontSize: 20.sp,
+    fontSize: 20,
     fontWeight: FontWeight.w400,
   );
 
   static TextStyle sansB2 = TextStyle(
     fontFamily: 'Open Sans',
     color: AppColours.neutralTxt,
-    fontSize: 18.sp,
+    fontSize: 18,
     overflow: TextOverflow.visible,
     fontWeight: FontWeight.w400,
   );
@@ -101,51 +101,51 @@ abstract class AppTextStyles {
   static TextStyle sansB3 = TextStyle(
     fontFamily: 'Open Sans',
     color: AppColours.neutralTxt,
-    fontSize: 16.sp,
+    fontSize: 16,
     fontWeight: FontWeight.w500,
   );
   static TextStyle sansBB = TextStyle(
     fontFamily: 'Open Sans',
     color: AppColours.primaryBg,
-    fontSize: 16.sp,
+    fontSize: 16,
     fontWeight: FontWeight.w700,
   );
   static TextStyle sansAB = TextStyle(
     fontFamily: 'Open Sans',
     color: AppColours.neutralTxt,
-    fontSize: 14.sp,
+    fontSize: 14,
     fontWeight: FontWeight.w700,
   );
   static TextStyle sans14Red = TextStyle(
     fontFamily: 'Open Sans',
     color: AppColours.primaryBg,
-    fontSize: 14.sp,
+    fontSize: 14,
     fontWeight: FontWeight.w700,
   );
 
   static TextStyle sans14W400 = TextStyle(
     fontFamily: 'Open Sans',
     color: AppColours.neutralTxt,
-    fontSize: 14.sp,
+    fontSize: 14,
     fontWeight: FontWeight.w400,
   );
 
   static TextStyle imgTxt = TextStyle(
     fontFamily: 'Open Sans',
     color: AppColours.white,
-    fontSize: 14.sp,
+    fontSize: 14,
     fontWeight: FontWeight.w700,
   );
   static TextStyle sansBtn = TextStyle(
     fontFamily: 'Open Sans',
     color: AppColours.white,
-    fontSize: 12.sp,
+    fontSize: 12,
     fontWeight: FontWeight.w700,
   );
   static TextStyle sansInfo = TextStyle(
     fontFamily: 'Open Sans',
     color: AppColours.bodyTxt,
-    fontSize: 12.sp,
+    fontSize: 12,
     fontWeight: FontWeight.w700,
   );
 }
