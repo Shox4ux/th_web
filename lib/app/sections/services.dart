@@ -94,7 +94,7 @@ class ServiceCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
-      width: 350.w,
+      width: 320.w,
       height: 470.h,
       padding: EdgeInsets.only(
         top: 49.h,

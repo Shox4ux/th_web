@@ -65,7 +65,7 @@ class ContactsSection extends StatelessWidget {
         Container(
           color: AppColours.primaryBg,
           height: double.infinity,
-          width: 600.w,
+          width: 500.w,
           child: ImageHolder(image: AppImages.us),
         ),
       ],

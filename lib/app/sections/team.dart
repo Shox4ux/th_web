@@ -96,8 +96,8 @@ class _TeamCard extends StatelessWidget {
             decoration: BoxDecoration(
               border: Border.all(color: AppColours.cardBorder),
             ),
-            width: 260.w,
-            height: 280.h,
+            width: 240.w,
+            height: 300.h,
             child: ImageHolder(image: AppImages.pro1),
           ),
           SizedBox(height: 32.h),

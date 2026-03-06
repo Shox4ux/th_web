@@ -51,7 +51,7 @@ class SuccessSection extends StatelessWidget {
   Widget build(BuildContext context) {
     return Row(
       crossAxisAlignment: CrossAxisAlignment.start,
-      spacing: 260.w,
+      spacing: 140.w,
       children: [
         _InfoCard(),
         Expanded(
@@ -81,13 +81,13 @@ class _StoryCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
-      height: 460.h,
+      height: 560.h,
       margin: isOdd
           ? EdgeInsets.only(bottom: 50.h)
           : EdgeInsets.only(top: 50.h),
       padding: EdgeInsets.only(
         top: 50.h,
-        left: 50.w,
+        left: 30.w,
         bottom: 50.h,
         right: 30.w,
       ),
@@ -109,8 +109,11 @@ class _StoryCard extends StatelessWidget {
           ),
           Row(
             children: [
-              CircleAvatar(radius: 26.r, child: Image.asset(data.img)),
-              SizedBox(width: 24.w),
+              CircleAvatar(
+                radius: 26.r,
+                child: Image.asset(data.img, fit: BoxFit.cover),
+              ),
+              SizedBox(width: 20.w),
               Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
